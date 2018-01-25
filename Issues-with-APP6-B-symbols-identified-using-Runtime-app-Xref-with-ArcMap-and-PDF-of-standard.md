@@ -2,6 +2,9 @@
 with this PR:
 https://github.com/Esri/military-features-data/pull/292
 
+There remain some issues that may be problems with the style/stylx:
+https://github.com/ArcGIS/solutions-defense/issues/565
+
 | Attributes from Comp Test Data                                                                     | Description From Standard              | Heirarchy        | Sym-ID          | Search                                                                                                                                   | Actual Standard                                                                                 | Note                                            | 
 |----------------------------------------------------------------------------------------------------|----------------------------------------|------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|-------------------------------------------------| 
 | "OID 189                                                                                           |                                        |                  |                 |                                                                                                                                          |                                                                                                 |                                                 | 
