@@ -4,3 +4,4 @@
 * [Runtime test apps](https://github.com/Esri/military-features-data/wiki/Runtime-Test-Apps)
 
 ### Working with Style Files
+* [Stylx generation app](https://github.com/Esri/military-features-data/wiki/Stylx-generation-app)
