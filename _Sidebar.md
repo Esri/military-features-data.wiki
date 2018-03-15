@@ -5,3 +5,4 @@
 
 ### Working with Style Files
 * [Stylx generation app](https://github.com/Esri/military-features-data/wiki/Stylx-generation-app)
+* [Working with .csv files to generate a .stylx](https://github.com/Esri/military-features-data/wiki/Working-with-.csv-files-to-generate-a-.stylx)
