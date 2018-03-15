@@ -1,0 +1,1 @@
+Get the Stylx generation app from https://esri.app.box.com/s/s042ujvrzrhtx7kufz6o8srxcweibeaq
