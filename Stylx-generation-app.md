@@ -1,1 +1,1 @@
-Get the Stylx generation app from https://esri.app.box.com/s/s042ujvrzrhtx7kufz6o8srxcweibeaq
+Get the Stylx generation app [here](https://github.com/Esri/military-features-data/wiki/Stylx-generation-app).
