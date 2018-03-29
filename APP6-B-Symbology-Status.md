@@ -33,8 +33,8 @@ Issue #291
 
 **_version pro version Runtime_**
 * sic symbol 
-* name symbol i
-* mage 
+* name 
+* symbol image 
 * oid in featureclass in a project 
 * issue number 
 
