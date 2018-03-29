@@ -16,7 +16,7 @@ Issue logged: https://github.com/Esri/military-features-data/issues/320
 
 **Order of battle**, position 15. This position provides additional information about the role of a symbol in the battlespace. For example, a bomber that has nuclear weapons on board may be strategic force-related, or a tactical
 graphic may also perform the role of a control point.
-Position 15 indicates order of battle
+Runtime app is not drawing any Order of Battle modifiers. May appear in Pro as labels. Issue submitted: https://github.com/Esri/military-features-data/issues/321
 
 **Issues Resolved**
 Specific issues that had been previously logged with specific sets of APP6-B symbols that have been fixed:
