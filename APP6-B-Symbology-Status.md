@@ -50,6 +50,7 @@ Issue #291
 5. Screen shot the image in ArcGIS Pro
 6. Update the tested Pro Project with images
 7. Update the Military Symbology test results table with:
+
 * sic symbol 
 * name symbol 
 * image 
