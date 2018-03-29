@@ -12,6 +12,7 @@ We _do not support_ the dotted line border for Assumed Friend (draws as Friend),
 **Mobility**:  Modifiers on Equipment - Some are failing, issue logged (https://github.com/Esri/military-features-data/issues/316).
 
 **Country Code**: APP-6B standard doc indicates that positions 13 and 14 may indicate county, using the FIPS Pub 10 series. The codes are not included in the APP6-B standard document. This series has subsequently been [deprecated for use by the US military](http://bea.osd.mil/bea11/htm/DoDCountryCode.htm), though they are listed here, in a [wikipedia entry](https://en.wikipedia.org/wiki/List_of_FIPS_country_codes).
+Issue logged: https://github.com/Esri/military-features-data/issues/320
 
 
 **Issues Resolved**
