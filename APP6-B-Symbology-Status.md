@@ -30,6 +30,7 @@ mage
 oid in featureclass in a project 
 issue number 
 
+
 **What symbols have failed**
 
 version pro version runtime
@@ -38,7 +39,7 @@ screen standard
 page number for the standard
 identify if any other information was needed
 
-**Steps to test Military Symbology: **
+**Steps to test Military Symbology:**
 
 Add the ID to the Test batch file 
 Run the Runtime APP
