@@ -1,7 +1,7 @@
 **Battle Dimensions**: We draw all Battle Dimension frames correctly
 
 **Affiliation**: We draw the basic Friendly, Hostile, Neutral, and Unknown frames with the correct color fills.  
-We _do not support_ the dotted line border for Assumed Friend (draws as Friend), Suspect (draws as Hostile), and Pending (draws and Unknown).This is logged in https://github.com/Esri/military-features-data/issues/295
+We _do not support_ the dotted line border for Assumed Friend (draws as Friend), Suspect (draws as Hostile), and Pending (draws as Unknown).This is logged in https://github.com/Esri/military-features-data/issues/295
 
 **Faker** and **Joker** are supported.
 
