@@ -22,6 +22,7 @@ Issue #73
 Issue #291 
 
 **What do we support - what have we tested**
+
 version pro version Runtime
 sic symbol 
 name symbol i
@@ -30,6 +31,7 @@ oid in featureclass in a project
 issue number 
 
 **What symbols have failed**
+
 version pro version runtime
 sic
 screen standard
@@ -37,6 +39,7 @@ page number for the standard
 identify if any other information was needed
 
 **Steps to test Military Symbology: **
+
 Add the ID to the Test batch file 
 Run the Runtime APP
 Compare the images with the standard
