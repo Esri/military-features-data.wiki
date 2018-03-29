@@ -14,6 +14,9 @@ We _do not support_ the dotted line border for Assumed Friend (draws as Friend),
 **Country Code**: APP-6B standard doc indicates that positions 13 and 14 may indicate county, using the FIPS Pub 10 series. The codes are not included in the APP6-B standard document. This series has subsequently been [deprecated for use by the US military](http://bea.osd.mil/bea11/htm/DoDCountryCode.htm), though they are listed here, in a [wikipedia entry](https://en.wikipedia.org/wiki/List_of_FIPS_country_codes).
 Issue logged: https://github.com/Esri/military-features-data/issues/320
 
+**Order of battle**, position 15. This position provides additional information about the role of a symbol in the battlespace. For example, a bomber that has nuclear weapons on board may be strategic force-related, or a tactical
+graphic may also perform the role of a control point.
+Position 15 indicates order of battle
 
 **Issues Resolved**
 Specific issues that had been previously logged with specific sets of APP6-B symbols that have been fixed:
