@@ -43,15 +43,15 @@ Issue #291
 
 **Steps to test Military Symbology:**
 
-* Add the ID to the Test batch file 
-* Run the Runtime APP
-* Compare the images with the standard
-* Screen shot the standard
-* Screen shot the image in ArcGIS Pro
-* Update the tested Pro Project with images
-* Update the Military Symbology test results table with:
-1. sic symbol 
-2. name symbol i
-3. mage 
-4. oid in featureclass in a project 
-5. issue number 
+1. Add the ID to the Test batch file 
+2. Run the Runtime APP
+3. Compare the images with the standard
+4. Screen shot the standard
+5. Screen shot the image in ArcGIS Pro
+6. Update the tested Pro Project with images
+7. Update the Military Symbology test results table with:
+* sic symbol 
+* name symbol 
+* image 
+* oid in featureclass in a project 
+* issue number 
