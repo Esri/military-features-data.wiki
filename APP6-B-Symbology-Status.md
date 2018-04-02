@@ -37,6 +37,7 @@ Issue #291
 * symbol image 
 * oid in featureclass in a project 
 * issue number 
+* status (pass or failed)
 
 
 **What symbols have failed**
@@ -46,6 +47,7 @@ Issue #291
 * screen standard
 * page number for the standard
 * identify if any other information was needed
+* status (pass or failed)
 
 **Steps to test Military Symbology:**
 
