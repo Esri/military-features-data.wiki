@@ -43,7 +43,7 @@
 
 #### How to use the scripts:
 
-1. Download scripts folder from the [military-features-data](https://github.com/Esri/military-features-data/tree/dev/military-symbology-styles/utils-and-source-data/issue-verification/) repository.
+1. Download the scripts folder from the [military-features-data](https://github.com/Esri/military-features-data/tree/dev/military-symbology-styles/utils-and-source-data/issue-verification/) repository.
     - military-features-data\military-symbology-styles\utils-and-source-data\issue-verification
 
 2. Add the symbol you have verified to the App6b-Tests-Results.csv
@@ -52,4 +52,16 @@
 3. Go to the standard, find the SIDC for your symbol.  Create a screen shot, crop out the image, save it in the same format as the SIDC .png.  Save this file to the "standard" folder.  Example: SFGPUCI--------.png
 
 4. To Verify in Pro:
-  Open
+  Open the TestAPP6B.ppkx Pro Package. Located in the [military-features-data](https://github.com/Esri/military-features-data/tree/dev/military-symbology-styles/utils-and-source-data/) repository.
+  - Open the appropriate layer (areas, lines, or points) attribute data.  Populate the content of your SIDC in the appropriate column.
+  - Zoom to the new entry.
+  - Take a screen shot of the newly added symbology, crop and save the image using the same SIDC naming convention:
+    - Example: SFGPUCI--------.png
+    - Save this file to the Pro folder.
+
+5. To verify in Runtime:
+  Utilize the [Runtime Symbol ID Export App](https://github.com/Esri/military-features-data/wiki/Runtime-Test-Apps):
+  - Save the image generated to the Runtime folder, also using the SIDC naming convention.
+  - Example: SFGPUCI--------.png
+
+6. Repeat these steps as needed to populate the verification table.
