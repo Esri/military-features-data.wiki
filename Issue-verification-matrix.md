@@ -61,6 +61,7 @@
 
 5. To verify in Runtime:
   Utilize the [Runtime Symbol ID Export App](https://github.com/Esri/military-features-data/wiki/Runtime-Test-Apps):
+  - Instructions on how to run this application are located in the Runtime application's .zip file
   - Save the image generated to the Runtime folder, also using the SIDC naming convention.
   - Example: SFGPUCI--------.png
 
