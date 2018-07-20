@@ -4,6 +4,17 @@ Welcome to the military-features-data wiki!
 
 This wiki is intended to provide additional information about the Military Features Data repository. 
 
-## Pages
+## General Information
 
-1. [Known-Issues](./Known-Issues)
+* [Known-Issues](./Known-Issues)
+
+## Procedures
+
+* [Creating Dictionary Renderer Style Files](./Creating-Dictionary-Renderer-Style-Files)
+* [Working with the CSV Specification Files](./Working-with-.csv-files-to-generate-a-.stylx)
+
+## Testing
+
+* [Runtime Testing Applications](./Runtime-Test-Apps)
+* [APP-6(B) Issues](./Issues-with-APP6-B-symbols-identified-using-Runtime-app-Xref-with-ArcMap-and-PDF-of-standard)
+* [Issue-verification-matrix](./Issue-verification-matrix)
