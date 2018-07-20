@@ -9,6 +9,7 @@
 
 ## Requirements
 
+* Pro **2.2** or later
 * [This repo](https://github.com/Esri/military-features-data) has been cloned to your local machine
 * A local set of Military Feature source .svg images in the expected file/folder format
     * These files are [obtained from the repo here](https://github.com/Esri/military-features-data/tree/dev/military-symbology-styles/utils-and-source-data/svg)  
