@@ -1,9 +1,16 @@
-* [APP6-B STYLX/Symbology Status](https://github.com/Esri/military-features-data/wiki/APP6-B-Symbology-Status)
-* [Known Issues](https://github.com/Esri/military-features-data/wiki/Known-Issues)
-* [Issues with APP6-B symbols identified using Runtime app](https://github.com/Esri/military-features-data/wiki/Issues-with-APP6-B-symbols-identified-using-Runtime-app-Xref-with-ArcMap-and-PDF-of-standard)
-* [Point ordering CSV](https://github.com/Esri/military-features-data/wiki/Point-Ordering-CSV)
-* [Runtime test apps](https://github.com/Esri/military-features-data/wiki/Runtime-Test-Apps)
+### General Information
 
-### Working with Style Files
-* [Stylx generation app](https://github.com/Esri/military-features-data/wiki/Stylx-generation-app)
-* [Working with .csv files to generate a .stylx](https://github.com/Esri/military-features-data/wiki/Working-with-.csv-files-to-generate-a-.stylx)
+* [Known Issues](./Known-Issues)
+
+### Procedures
+
+* [Stylx generation](./Creating-Dictionary-Renderer-Style-Files)
+* [Working with .csv files to generate a .stylx](./Working-with-.csv-files-to-generate-a-.stylx)
+
+### Testing 
+
+* [APP6-B STYLX/Symbology Status](./APP6-B-Symbology-Status)
+* [Issues with APP6-B symbols identified using Runtime app](./Issues-with-APP6-B-symbols-identified-using-Runtime-app-Xref-with-ArcMap-and-PDF-of-standard)
+* [Point ordering CSV](./Point-Ordering-CSV)
+* [Runtime test apps](./Runtime-Test-Apps)
+
