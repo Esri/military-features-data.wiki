@@ -1,6 +1,7 @@
 ### General Information
 
 * [Known Issues](./Known-Issues)
+* [Point ordering CSV](./Point-Ordering-CSV)
 
 ### Procedures
 
@@ -11,6 +12,5 @@
 
 * [APP6-B STYLX/Symbology Status](./APP6-B-Symbology-Status)
 * [Issues with APP6-B symbols identified using Runtime app](./Issues-with-APP6-B-symbols-identified-using-Runtime-app-Xref-with-ArcMap-and-PDF-of-standard)
-* [Point ordering CSV](./Point-Ordering-CSV)
 * [Runtime test apps](./Runtime-Test-Apps)
 
