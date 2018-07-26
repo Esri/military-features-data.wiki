@@ -7,6 +7,7 @@ This wiki is intended to provide additional information about the Military Featu
 ## General Information
 
 * [About the Dictionary Renderer](./Dictionary-Renderer)
+* [Dictionary Renderer Style Design](./Style-Design)
 * [Known-Issues](./Known-Issues)
 * [Point ordering CSV](./Point-Ordering-CSV)
 
