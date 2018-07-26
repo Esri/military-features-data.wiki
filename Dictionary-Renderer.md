@@ -15,13 +15,16 @@ The Dictionary Renderer is a multiple attribute renderer used to create composit
 
 * Style File - a set of symbol layers/primitives with unique IDs (keys)
 * Rule Engine - software to convert a features attributes into a multilayer symbol
+    * The output of the Rule Engine is the data necessary to construct a CIMSymbol
 * Map Renderer - software to draw multilayer symbols 
+    * The Map Renderer draws CIMSymbols 
 
-![Image of Military Features Data](./images/DictionaryRenderer.png)
+![Image of Dictionary Renderer](./images/DictionaryRenderer.png)
 
 #### Dictionary Style Files
 
-The Style Files used by the Dictionary Renderer are maintained in this repo and are published to end users at: http://solutions.arcgis.com/defense/help/military-symbology-styles/
+The Style Files used by the Dictionary Renderer are editable in ArcGIS Pro and are maintained in this repo. 
+These styles are published to end users at: http://solutions.arcgis.com/defense/help/military-symbology-styles/
 
 The Dictionary Style File contains:
 
@@ -37,7 +40,13 @@ The Dictionary Style File contains:
    3. Maplex Placement
 3. Mapping between Symbols and Label Rules
 
+While the styles are edited in ArcGIS Pro, they may also be viewed in a Sqlite Editor. Viewing these files in an alternate editor shows some of the relationships above.
 
+![Image of Style Table](./images/StyleItemsTable.png)
 
+#### Dictionary Rule Engine
 
+The Rule Engine converts a set of attributes into a list of primitive symbols and label rules.
+
+![Image of Rule Engine](./images/RuleEngine.png)
 
