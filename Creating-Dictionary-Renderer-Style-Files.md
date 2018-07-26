@@ -10,7 +10,7 @@
 
 ## Requirements
 
-* Experience using the [ArcGIS Dictionary Renderer](./Dictionary-Renderer.md)
+* Experience using the [ArcGIS Dictionary Renderer](./Dictionary-Renderer)
 * Pro **2.2** or later
 * [This repo](https://github.com/Esri/military-features-data) has been cloned to your local machine
 * A local set of Military Feature source .svg images in the expected file/folder format
