@@ -40,7 +40,9 @@ The Dictionary Style File contains:
    3. Maplex Placement
 3. Mapping between Symbols and Label Rules
 
-While the styles are edited in ArcGIS Pro, they may also be viewed in a Sqlite Editor. Viewing these files in an alternate editor shows some of the relationships above.
+For more information on the Style File consult the [Style File Design section](./Style-Design).
+
+While the styles are normally edited and maintained in ArcGIS Pro, they may also be viewed in a SQLite Editor. Viewing these files in an alternate editor shows some of the relationships above.
 
 ![Image of Style Table](./images/StyleItemsTable.png)
 
