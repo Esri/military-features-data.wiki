@@ -4,11 +4,13 @@
 
 * These steps and utilities are used to: 
     * Convert a set of (1) Scalable Vector Graphics (SVG/.svg) files and (2) Comma-Delimited/Separated Values (CSV/.csv) specification files/metadata into ArcGIS Pro/Runtime Mobile Style File (.stylx) **Point Symbols** 
+    * These symbols are created using the ArcGIS Cartographic Information Model (CIM) for Symbols
     * Merge the **Point Symbols** Mobile Style generated (in step above) with a version of the .stylx that is manually created/maintained that contains Lines, Areas, and Labels
     * Validate that the .stylx has been created correctly and can be used in ArcGIS Pro and Runtime
 
 ## Requirements
 
+* Experience using the [ArcGIS Dictionary Renderer](./Dictionary-Renderer.md)
 * Pro **2.2** or later
 * [This repo](https://github.com/Esri/military-features-data) has been cloned to your local machine
 * A local set of Military Feature source .svg images in the expected file/folder format
@@ -19,7 +21,18 @@
 * The Military Style creation Pro Addin available at:
     * https://github.com/Esri/military-features-data/tree/dev/military-symbology-styles/utils-and-source-data/style-creation-utilities/GenerateSVGStyle/PreBuiltAddin
 
-## General Instructions 
+## General Process
+
+The general steps to create a Dictionary Renderer style file from source data are shown below:
+
+1. In ArcGIS, on the targeted version of Pro/CIM, manually edit and maintain a style that contains the point, line, polygon, text, and text placement (Maplex) symbols
+2. Using the Pro Addin below, create a style from raw SVG source files and metadata
+3. Merge the styles from 1, 2 above into a single style
+4. Set label mappings     
+
+![Image of Creating Styles](./images/CreatingStyle.png)
+
+## Step-By-Step Instructions 
 
 * Download and install the pre-built Pro Addin available at:
     * Download from: https://github.com/Esri/military-features-data/tree/dev/military-symbology-styles/utils-and-source-data/style-creation-utilities/GenerateSVGStyle/PreBuiltAddin

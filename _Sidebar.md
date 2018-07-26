@@ -1,5 +1,6 @@
 ### General Information
 
+* [Dictionary Renderer](./Dictionary-Renderer.md)
 * [Known Issues](./Known-Issues)
 * [Point ordering CSV](./Point-Ordering-CSV)
 
