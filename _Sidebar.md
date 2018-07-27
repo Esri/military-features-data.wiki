@@ -8,6 +8,7 @@
 ### Procedures
 
 * [Stylx generation](./Creating-Dictionary-Renderer-Style-Files)
+* [Style Editing](./Style-Editing-Scenarios)
 * [Working with .csv files to generate a .stylx](./Working-with-.csv-files-to-generate-a-.stylx)
 
 ### Testing 

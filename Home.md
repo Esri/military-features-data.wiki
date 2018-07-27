@@ -14,6 +14,7 @@ This wiki is intended to provide additional information about the Military Featu
 ## Procedures
 
 * [Creating Dictionary Renderer Style Files](./Creating-Dictionary-Renderer-Style-Files)
+* [Style Editing Scenarios](./Style-Editing-Scenarios)
 * [Working with the CSV Specification Files](./Working-with-.csv-files-to-generate-a-.stylx)
 
 ## Testing
